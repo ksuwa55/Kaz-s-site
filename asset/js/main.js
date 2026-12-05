@@ -44,7 +44,7 @@ const PROJECTS = [
     summary:
       'A fast, SEO-optimised business website built with Next.js, a headless CMS and Cloudflare, delivered pro bono for a real client.',
     tags: ['Next.js', 'TypeScript', 'MicroCMS', 'Resend API', 'Cloudflare'],
-    icon: 'storefront',
+    image: 'asset/img/engineering/kitchen-studio.webp',
     background:
       'The client needed a modern website they could update themselves, without relying on an engineer for every content change.',
     architecture: [
