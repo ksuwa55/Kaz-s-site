@@ -564,6 +564,15 @@ button { font: inherit; }
 .modal::backdrop { background: rgba(15, 23, 35, 0.55); backdrop-filter: blur(2px); }
 .modal[open] { display: flex; flex-direction: column; }
 
+/* Scroll container: hero + body scroll together inside the fixed-height dialog */
+.modal-content {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+}
+
 .modal-hero {
     flex: none;
     height: 240px;
@@ -573,7 +582,6 @@ button { font: inherit; }
 
 .modal-body {
     padding: 1.6rem 2rem 2rem;
-    overflow-y: auto;
 }
 .modal-body h3 { font-size: 1.3rem; margin: 0.25rem 0 0.75rem; }
 .modal-body h4 {
