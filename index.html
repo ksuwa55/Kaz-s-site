@@ -3,390 +3,257 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Compiled and minified CSS -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
-    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Engineering Portfolio | Kazuki Suwabe</title>
+    <meta name="description" content="Engineering portfolio of Kazuki Suwabe — data engineer and architect working across cloud, full-stack development and AI-driven automation.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="asset/img/profile/favicon.png">
     <link rel="stylesheet" href="asset/css/style.css">
-    <title>Kaz`s site</title>
 </head>
-<body>
-    <ul class="sidenav" id="mobile-nav">
-        <li><a href="#">Top</a></li>
-        <li><a href="#about-me-container">About</a></li>
-        <li><a href="#experience-container">Experience</a></li>
-        <li><a href="#works-container">Portfolio</a></li>
-        <li><a href="#skillset-container">Skills</a></li>
-    </ul>
-    <header>
-        <div class="navbar-fixed">
-            <nav>
-                <div class="nav-wrapper">
-                    <a href="#" class="brand-logo">
-                        <span class="logo-monogram">KS</span>
-                    </a>
-                    <a href="#" data-target="mobile-nav" class="sidenav-trigger hide-on-large-only">
-                        <i class="material-icons">menu</i>
-                    </a>
-                    <ul id="nav-mobile" class="right hide-on-med-and-down">
-                        <li><a href="#" class="scroll-to-top-li">Top</a></li>
-                        <li><a href="#about-me-container" class="scroll-to-top-li">About</a></li>
-                        <li><a href="#experience-container" class="scroll-to-top-li">Experience</a></li>
-                        <li><a href="#works-container" class="scroll-to-top-li">Portfolio</a></li>
-                        <li><a href="#skillset-container" class="scroll-to-top-li">Skills</a></li>
-                    </ul>
-                </div>
+<body data-mode="engineering">
+
+    <!-- ===== Shared header ===== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#top" class="brand" aria-label="Back to top">
+                <img class="logo-image" src="asset/img/profile/logo.webp" alt="" width="40" height="40">
+                <span class="brand-name">Kazuki Suwabe</span>
+            </a>
+
+            <nav class="mode-switch" aria-label="Portfolio mode">
+                <a href="index.html" aria-current="page">Engineering</a>
+                <a href="research.html">Research</a>
+            </nav>
+
+            <button class="nav-toggle" type="button" aria-label="Open section menu" aria-expanded="false" aria-controls="section-nav">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+            <nav class="section-nav" id="section-nav" aria-label="Sections">
+                <ul>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                </ul>
             </nav>
         </div>
     </header>
 
-    <div id="top-banner-container" class="valign-wrapper top-wrapper">
-        <div class="container">
-            <div class="row center">
-                <h1 data-aos="fade-up" data-aos-delay="500" data-aos-duration="700">Kaz site</h1>
-                <h5 class="text-for-desktop"  data-aos="fade-up" data-aos-delay="500" data-aos-duration="700">A Portfolio of mine ..</h5>
-                <a href="#about-site-container">
-                    <i class="medium material-icons waves-effect waves-light white-text" data-aos="fade-up" data-aos-delay="500" data-aos-duration="700">arrow_circle_down</i>
-                </a>
-            </div>
-        </div>
-    </div>
-    <div id="about-site-container" class="section valign-wrapper pic-wrapper">
-        <div class="container">
-            <h1 class="center">About this site</h1>
-            <div class="row">
-                <div class="col s12">
-                    <p class="grey-text text-darken-3 center-align text-for-desktop">
-                        This is the portfolio site of Kaz, an engineer. <br>
-                        It showcases the work I have done and the skills I have acquired. <br> 
-                        I created this site to help you get to know me better. <br>
-                        Please enjoy a cup of tea and take a leisurely stroll around the site. <br>
+    <main id="top">
+        <!-- ===== Shared profile ===== -->
+        <section class="hero" aria-labelledby="profile-name">
+            <div class="container hero-inner">
+                <img class="profile-image" src="asset/img/profile/kazcat.webp" alt="Profile illustration of Kaz" width="168" height="168">
+                <div>
+                    <span class="hero-eyebrow">Engineering Portfolio</span>
+                    <h1 id="profile-name">Kazuki (Kaz) Suwabe</h1>
+                    <ul class="hero-affiliations">
+                        <li>Data Engineer / Architect — JDSC Co., Ltd.</li>
+                        <li>MPhil/PhD Researcher — Oxford Brookes University</li>
+                    </ul>
+                    <p class="hero-location"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0114 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Oxford, United Kingdom</p>
+                    <p class="hero-lead">
+                        I design enterprise data platforms and AI-driven automation, bridging AWS cloud
+                        infrastructure, full-stack development (Java, Next.js) and the Microsoft Fabric ecosystem.
+                        MSc in Computing Science (Distinction) and Licensed Scrum Master.
                     </p>
+                    <div class="contact-links">
+                        <a href="mailto:ksuwabe30@gmail.com">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+                            Email
+                        </a>
+                        <a href="https://github.com/ksuwa55" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                            GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/kazuki-suwabe-6121761bb/" target="_blank" rel="noopener">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                            LinkedIn
+                        </a>
+                    </div>
+                    <p class="mode-cta">Interested in my academic work? <a href="research.html">View the Research Portfolio →</a></p>
                 </div>
             </div>
-        </div>
-    </div>
-    <div id="about-me-container" class="section valign-wrapper white-wrapper">
-        <div class="container">
-            <h1 class="center">About me</h1>
-                <div class="row">
-                    <div class="col s12 m2 offset-m2">
-                        <img id="profile-image" src="asset/img/kazcat.png" alt="プロフィール画像" 
-                        width="150" height="150" data-aos-duration="300" data-aos="zoom-in" data-aos-once="true" class="aos-init aos-animate">
-                    </div>
-                    <div class="col s12 m6">
-                        <p> I'm a Data Engineer and Architect from Shizuoka, Japan, with a foundation in software engineering
-                            and an MSc in Computing Science (Distinction) from Oxford Brookes University.
-                            I started out building BI dashboards, then moved into full-stack and infrastructure engineering,
-                            and now design enterprise-scale data platforms and AI-driven automation agents.
-                            I bridge cloud infrastructure (AWS) with full-stack development (Java, Next.js), and bring
-                            advanced proficiency in the Microsoft Fabric ecosystem. I'm a certified Scrum Master, focused on
-                            delivering scalable, high-performance solutions that align data engineering with agile delivery.</p>
-                        <div class="row">
-                            <i class="small material-icons col">place</i><p class="col">Tokyo</p>
-                        </div>
-                    </div>
+        </section>
+
+        <!-- ===== Skills ===== -->
+        <section id="skills" class="section" aria-labelledby="skills-title">
+            <div class="container">
+                <div class="section-head">
+                    <h2 id="skills-title">Skills</h2>
+                    <p>Grouped by area, each with the context in which I've used it in practice.</p>
                 </div>
-            </div>
-        </div>
-    </div>
-    <div id="experience-container" class="section valign-wrapper white-wrapper">
-        <div class="container">
-            <h1 class="center">Experience</h1>
-            <ul class="timeline">
-                <li class="timeline-item">
-                    <div class="timeline-header">
-                        <h5>Data Engineer / Architect</h5>
-                        <span class="timeline-date">2026 – Present</span>
-                    </div>
-                    <p class="timeline-company">JDSC Co., Ltd.</p>
-                    <ul class="timeline-bullets">
-                        <li>Led end-to-end development of AI-driven automation agents (Copilot Studio, SharePoint, Fabric) that automate quarterly management meeting materials.</li>
-                        <li>Architected an enterprise financial reporting platform on Microsoft Fabric and Power BI, unifying fragmented data sources.</li>
-                        <li>Established DataOps and CI/CD practices, migrating legacy reporting environments to Git-based version control and automated Fabric deployment pipelines.</li>
-                    </ul>
-                </li>
-                <li class="timeline-item">
-                    <div class="timeline-header">
-                        <h5>System Engineer</h5>
-                        <span class="timeline-date">2021 – 2026</span>
-                    </div>
-                    <p class="timeline-company">AXA Life Insurance Co., Ltd.</p>
-                    <ul class="timeline-bullets">
-                        <li>Worked on a large-scale sales support system (30+ members across internal and partner companies), migrating daily batch processing to AWS Lambda/Glue with Step Functions orchestration.</li>
-                        <li>Implemented backend features in Java (Spring Boot), including SOAP and REST APIs, and frontend enhancements in Backbone.js/React.js.</li>
-                        <li>Managed releases with Jenkins and OpenShift, and acted as Scrum Master introducing Agile ceremonies to an investment workflow project built on Microsoft Power Platform.</li>
-                    </ul>
-                </li>
-                <li class="timeline-item">
-                    <div class="timeline-header">
-                        <h5>BI Engineer and Consultant</h5>
-                        <span class="timeline-date">2018 – 2020</span>
-                    </div>
-                    <p class="timeline-company">GranValley Co., Ltd.</p>
-                    <ul class="timeline-bullets">
-                        <li>Developed data visualization systems for manufacturing clients using QlikView and SAP Analytics Cloud.</li>
-                        <li>Designed and deployed three accounting data visualization solutions with QlikView.</li>
-                        <li>Processed and transformed large datasets with Python for integration with BI tools.</li>
-                    </ul>
-                </li>
-            </ul>
-        </div>
-    </div>
-    <div id="works-container" class="section valign-wrapper pic-wrapper">
-        <div class="container">
-            <div class="row center">
-                    <h1 class="center">Works</h1>
-                    <p class="center">Introduction of my work.</p>
-            </div>
-                <div class="row center">
-                    <div class="col s12 m4">
-                        <div>
-                            <a href="#modal-miyabisai" class="modal-trigger">
-                                <div class="card hoverable">
-                                    <div class="card-image valign-wrapper">
-                                        <div class="image-wrapper">
-                                            <div class="div-cover project-icon-cover">
-                                                <i class="large material-icons">storefront</i>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                            <p class="center-align project-title grey-text text-darken-3">Miyabisai</p>
-                        </div>
-                    </div>
-                    <div class="col s12 m4">
-                        <div>
-                            <a href="#modal0" class="modal-trigger">
-                                <div class="card hoverable">
-                                    <div class="card-image valign-wrapper">
-                                        <div class="image-wrapper">
-                                            <div class="div-cover" style="background-image: url(asset/img/testmanagementtool.png)"></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                            <p class="center-align project-title grey-text text-darken-3">Simple Test Tool</p>
-                        </div>
-                    </div>
-                    <div class="col s12 m4">
-                        <div>
-                            <a href="#modal1" class="modal-trigger">
-                                <div class="card hoverable">
-                                    <div class="card-image valign-wrapper">
-                                        <div class="image-wrapper">
-                                            <div class="div-cover" style="background-image: url(asset/img/gradingapp.png)"></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                            <p class="center-align project-title grey-text text-darken-3">Grade Management Tool</p>
-                        </div>
-                    </div>
+
+                <div class="filter-bar" id="skill-filter" role="group" aria-label="Filter skills by category">
+                    <button type="button" class="chip" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" class="chip" data-filter="data" aria-pressed="false">Data Engineering &amp; BI</button>
+                    <button type="button" class="chip" data-filter="cloud" aria-pressed="false">Cloud &amp; DevOps</button>
+                    <button type="button" class="chip" data-filter="web" aria-pressed="false">Backend &amp; Web</button>
+                    <button type="button" class="chip" data-filter="ai" aria-pressed="false">AI &amp; Automation</button>
+                    <button type="button" class="chip" data-filter="db" aria-pressed="false">Databases &amp; APIs</button>
                 </div>
-                <div class="row center">
-                    <div class="col s12 m4">
-                        <div>
-                            <a href="#modal2" class="modal-trigger">
-                                <div class="card hoverable">
-                                    <div class="card-image valign-wrapper">
-                                        <div class="image-wrapper">
-                                            <div class="div-cover" style="background-image: url(asset/img/mysite.jpeg)"></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                            <p class="center-align project-title grey-text text-darken-3">My Personal Site</p>
-                        </div>
-                    </div>
-                    <div class="col s12 m4">
-                        <div>
-                            <a href="#modal3" class="modal-trigger">
-                                <div class="card hoverable">
-                                    <div class="card-image valign-wrapper">
-                                        <div class="image-wrapper">
-                                            <div class="div-cover" style="background-image: url(asset/img/scraper.png)"></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                            <p class="center-align project-title grey-text text-darken-3">Market Scraper</p>
-                        </div>
-                    </div>
-                    <div class="col s12 m4">
-                        <div>
-                            <a href="#modal4" class="modal-trigger">
-                                <div class="card hoverable">
-                                    <div class="card-image valign-wrapper">
-                                        <div class="image-wrapper">
-                                            <div class="div-cover" style="background-image: url(asset/img/aseetmgt.png)"></div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </a>
-                            <p class="center-align project-title grey-text text-darken-3">Asset Management Tool</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="modal" id="modal-miyabisai">
-            <button class="modal-close-button" onclick="closeModal('modal-miyabisai')">×</button>
-            <div class="modal-hero modal-hero-icon">
-                <i class="large material-icons">storefront</i>
-            </div>
-            <div class="modal-body">
-                <h5>Miyabisai</h5>
-                <p>Lead web developer (pro bono) for a modern, high-performance business website. Architected the frontend
-                    with Next.js for optimal SEO, integrated MicroCMS as a headless CMS for an easy-to-use content
-                    workflow, and implemented automated email delivery via the Resend API, deployed on Cloudflare
-                    for high availability and edge performance.</p>
-                <p class="modal-tools"><strong>Tools:</strong> Next.js, MicroCMS, Resend API, Cloudflare</p>
-                <a class="modal-link" href="https://miyabisai.com" target="_blank">Visit Site →</a>
-            </div>
-        </div>
-        <div class="modal" id="modal0">
-            <button class="modal-close-button" onclick="closeModal('modal0')">×</button>
-            <div class="modal-hero">
-                <img src="asset/img/testmanagementtool.png" alt="Simple Test Tool">
-            </div>
-            <div class="modal-body">
-                <h5>Simple Test Tool</h5>
-                <p>This is a test management tool that I created for my thesis project during graduate school.
-                    I tried to keep its operability and UI simple, and it also serves as a project management tool.</p>
-                <p class="modal-tools"><strong>Tools:</strong> PHP/Laravel, MySQL</p>
-                <a class="modal-link" href="https://github.com/ksuwa55/online-test-management-platform" target="_blank">View on GitHub →</a>
-            </div>
-        </div>
-        <div class="modal" id="modal1">
-            <button class="modal-close-button" onclick="closeModal('modal1')">×</button>
-            <div class="modal-hero">
-                <img src="asset/img/gradingapp.png" alt="Grade Management Tool">
-            </div>
-            <div class="modal-body">
-                <h5>Grade Management Tool</h5>
-                <p>This application allows you to manage grade inputs, total grades, etc.</p>
-                <p class="modal-tools"><strong>Tools:</strong> PHP, MySQL</p>
-                <a class="modal-link" href="https://github.com/ksuwa55/GradingApp" target="_blank">View on GitHub →</a>
-            </div>
-        </div>
-        <div class="modal" id="modal2">
-            <button class="modal-close-button" onclick="closeModal('modal2')">×</button>
-            <div class="modal-hero">
-                <img src="asset/img/mysite.jpeg" alt="My Portfolio Site">
-            </div>
-            <div class="modal-body">
-                <h5>My Portfolio Site</h5>
-                <p>This is my portfolio site. I tried to keep the design easy to read and simple. Please take a look.</p>
-                <p class="modal-tools"><strong>Tools:</strong> HTML, CSS, JavaScript</p>
-                <a class="modal-link" href="https://github.com/ksuwa55/Kaz-s-site" target="_blank">View on GitHub →</a>
-            </div>
-        </div>
-        <div class="modal" id="modal3">
-            <button class="modal-close-button" onclick="closeModal('modal3')">×</button>
-            <div class="modal-hero">
-                <img src="asset/img/scraper.png" alt="Market Scraper">
-            </div>
-            <div class="modal-body">
-                <h5>Market Scraper</h5>
-                <p>This is a script that uses Python to get US stock prices, etc.</p>
-                <p class="modal-tools"><strong>Tools:</strong> Python</p>
-            </div>
-        </div>
-        <div class="modal" id="modal4">
-            <button class="modal-close-button" onclick="closeModal('modal4')">×</button>
-            <div class="modal-hero">
-                <img src="asset/img/aseetmgt.png" alt="Asset Management Tool">
-            </div>
-            <div class="modal-body">
-                <h5>Asset Management Tool</h5>
-                <p>It is a simple tool to add to and manage your assets.</p>
-                <p class="modal-tools"><strong>Tools:</strong> Java/Spring Boot, JavaScript/React, MySQL</p>
-                <a class="modal-link" href="https://github.com/ksuwa55/assestManagement" target="_blank">View on GitHub →</a>
-            </div>
-            </div>
-            <div class="modal-close-button btn-floating btn-large waves-effect waves-light" onclick="closeModal('modal4')">×</div>
-        </div>
-    </div>
-    
-    <div id="skillset-container" class="section valign-wrapper white-wrapper">
-        <div class="container">
-            <h1 class="center">Skills</h1>
-            <div class="row">
-                <div class="col s12 m12">
-                    <p> I have graphically summarized the skills I've built across full-stack development, cloud
-                        infrastructure, and data engineering. My core strength is bridging AWS cloud infrastructure
-                        with full-stack development (Java, Next.js), with advanced proficiency in the Microsoft
-                        Fabric ecosystem for enterprise data platforms and BI. I continue to deepen my expertise in
-                        AI-driven automation and large-scale data architecture.
-                    </p>
-                </div>
-                <div class="col s12 m4 aos-init aos-animate" data-aos-duration="700" data-aos="zoom-in" data-aos-once="true">
-                    <canvas id="frontendSkillChart"></canvas>
-                </div>
-                <div class="col s12 m4 aos-init aos-animate" data-aos-duration="700" data-aos="zoom-in" data-aos-once="true">
-                    <canvas id="backendSkillChart"></canvas>
-                </div>
-                <div class="col s12 m4 aos-init aos-animate" data-aos-duration="700" data-aos="zoom-in" data-aos-once="true">
-                    <canvas id="OtherSkillChart"></canvas>
-                </div>
-                <div class="row">
-                    <div class="col s12 m4"></div>
-                        <ul class="collection grey-text text-darken-2  col s12 m4">
-                            <li>5 - It is like limbs to me!</li>
-                            <li>4 - Can instruct other members</li>
-                            <li>3 - Can use it without any inconvenience</li>
-                            <li>2 - Several months of experience</li>
-                            <li>1 - Experienced a bit</li>
+
+                <div class="skill-groups">
+                    <div class="skill-group" data-category="data">
+                        <h3><span class="dot"></span>Data Engineering &amp; BI</h3>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Microsoft Fabric / Power BI</span><span class="skill-note">Designing financial data platforms; building ETL with Power Query and automating reporting.</span></li>
+                            <li><span class="skill-name">Snowflake / SAP BW</span><span class="skill-note">Extracting data from large-scale data warehouses and integrating it seamlessly with BI platforms.</span></li>
+                            <li><span class="skill-name">Python</span><span class="skill-note">Data transformation and preprocessing in ETL pipelines, plus scraping and automation scripts.</span></li>
+                            <li><span class="skill-name">QlikView / SAP Analytics Cloud</span><span class="skill-note">Designing and deploying accounting and management dashboards for manufacturing clients.</span></li>
                         </ul>
-                         <div class="col s12 m4"></div>
-                </div>
-                <div class="col s12 m12 aos-init aos-animate" data-aos-duration="700" data-aos="zoom-in" data-aos-once="true">
-                    From full-stack application development to cloud infrastructure and enterprise data platforms,
-                    I aim to be the engineer who can carry a project from requirements through to a scalable,
-                    production-ready system.
+                    </div>
+
+                    <div class="skill-group" data-category="cloud">
+                        <h3><span class="dot"></span>Cloud, Infrastructure &amp; DevOps</h3>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">AWS (Lambda, Glue, S3, Step Functions, Textract)</span><span class="skill-note">Migrating legacy batch jobs to serverless ETL and building infrastructure for AI-agent integrations.</span></li>
+                            <li><span class="skill-name">Terraform</span><span class="skill-note">Managing AWS resources as code (IaC) with continuous, automated infrastructure deployment.</span></li>
+                            <li><span class="skill-name">Docker / OpenShift</span><span class="skill-note">Containerising local development environments and running releases in enterprise environments.</span></li>
+                            <li><span class="skill-name">Cloudflare / GitHub CI/CD / Jenkins</span><span class="skill-note">Optimising edge delivery and building Git-based automated build and deployment pipelines.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group" data-category="web">
+                        <h3><span class="dot"></span>Backend &amp; Web Application</h3>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Java (Spring Boot)</span><span class="skill-note">Designing and implementing reliable REST / SOAP APIs that connect core databases with frontends.</span></li>
+                            <li><span class="skill-name">TypeScript / JavaScript (Next.js, React.js, Backbone.js)</span><span class="skill-note">SEO-aware modern frontends and feature enhancements for business applications.</span></li>
+                            <li><span class="skill-name">PHP (Laravel)</span><span class="skill-note">Full-stack web applications with authentication and access control, e.g. a test management system.</span></li>
+                            <li><span class="skill-name">Google Apps Script</span><span class="skill-note">Business automation tools integrated with Google Sheets, Gmail and other Workspace apps.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group" data-category="ai">
+                        <h3><span class="dot"></span>AI &amp; Workflow Automation</h3>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Microsoft Copilot Studio / Generative AI</span><span class="skill-note">Requirements through delivery of domain-specific AI agents, e.g. automating quarterly management meeting materials.</span></li>
+                            <li><span class="skill-name">Prompt Engineering</span><span class="skill-note">Optimising the accuracy of LLM-based information extraction and filtering.</span></li>
+                            <li><span class="skill-name">Microsoft Power Platform</span><span class="skill-note">Low-code automation of business processes such as investment workflows.</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group" data-category="db">
+                        <h3><span class="dot"></span>Databases &amp; Headless CMS / APIs</h3>
+                        <ul class="skill-list">
+                            <li><span class="skill-name">Oracle / MySQL / PostgreSQL / SQLite / SAP HANA</span><span class="skill-note">Database design and operation for core business systems, and optimising complex extraction queries.</span></li>
+                            <li><span class="skill-name">MicroCMS / Resend API</span><span class="skill-note">Content management for non-engineers and automated transactional email delivery.</span></li>
+                        </ul>
+                    </div>
                 </div>
             </div>
-        </div>
-    </div>
-    <div id="contact-container" class="section valign-wrapper pic-wrapper">
-        <div class="container">
-            <h4 class="center">
-                Thank you for visiting, 
-                <br> I hope you've gained a better understanding of who I am. I remain committed to staying diligent and continuously exploring the latest in technology every day. 
-                <br>Below, you can find links to each of my projects if you'd like to take a closer look. 
-                <br>Have a wonderful day!</h4>
-        </div>
-    </div>
-    <footer class="page-footer">
+        </section>
+
+        <!-- ===== Selected Projects ===== -->
+        <section id="projects" class="section section-alt" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-head">
+                    <h2 id="projects-title">Selected Projects</h2>
+                    <p>Four projects covering automation, client work, full-stack development and information design. Select a card for the background, architecture and highlights.</p>
+                </div>
+                <div class="project-grid" id="project-grid">
+                    <noscript><p>Please enable JavaScript to view the project list, or visit <a href="https://github.com/ksuwa55">github.com/ksuwa55</a>.</p></noscript>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Experience & Certifications ===== -->
+        <section id="experience" class="section" aria-labelledby="experience-title">
+            <div class="container">
+                <div class="section-head">
+                    <h2 id="experience-title">Experience &amp; Certifications</h2>
+                </div>
+
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <div class="timeline-header">
+                            <h3>Data Engineer / Architect</h3>
+                            <span class="timeline-date">2026 – Present</span>
+                        </div>
+                        <p class="timeline-org">JDSC Co., Ltd.</p>
+                        <ul class="timeline-bullets">
+                            <li>Led end-to-end development of AI agents (Copilot Studio, SharePoint, Fabric) that automate quarterly management meeting materials.</li>
+                            <li>Architected an enterprise financial reporting platform on Microsoft Fabric and Power BI, unifying fragmented data sources.</li>
+                            <li>Introduced DataOps and CI/CD, moving legacy reporting to Git-based version control and automated Fabric deployment pipelines.</li>
+                        </ul>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-header">
+                            <h3>System Engineer</h3>
+                            <span class="timeline-date">2021 – 2026</span>
+                        </div>
+                        <p class="timeline-org">AXA Life Insurance Co., Ltd.</p>
+                        <ul class="timeline-bullets">
+                            <li>Migrated daily batch processing of a large-scale sales support system (30+ members) to AWS Lambda/Glue orchestrated by Step Functions.</li>
+                            <li>Built backend features in Java (Spring Boot), including SOAP and REST APIs, and frontend enhancements in Backbone.js/React.js.</li>
+                            <li>Managed releases with Jenkins and OpenShift; acted as Scrum Master for an investment workflow project on Microsoft Power Platform.</li>
+                        </ul>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-header">
+                            <h3>BI Engineer &amp; Consultant</h3>
+                            <span class="timeline-date">2018 – 2020</span>
+                        </div>
+                        <p class="timeline-org">GranValley Co., Ltd.</p>
+                        <ul class="timeline-bullets">
+                            <li>Developed data visualisation systems for manufacturing clients with QlikView and SAP Analytics Cloud.</li>
+                            <li>Designed and deployed three accounting data visualisation solutions, processing large datasets with Python.</li>
+                        </ul>
+                    </li>
+                </ol>
+
+                <h3 class="subhead wide">Certifications</h3>
+                <div class="cert-grid">
+                    <div class="cert-card">
+                        <div class="cert-issuer">AWS</div>
+                        <div class="cert-name">AWS Certified Cloud Practitioner</div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-issuer">Scrum Inc.</div>
+                        <div class="cert-name">Licensed Scrum Master (LSM)</div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-issuer">Microsoft</div>
+                        <div class="cert-name">Microsoft Certified: Power Platform Fundamentals</div>
+                    </div>
+                </div>
+
+                <h3 class="subhead wide">Languages</h3>
+                <div class="lang-row">
+                    <span class="lang-pill"><strong>Japanese</strong> <span>— Native</span></span>
+                    <span class="lang-pill"><strong>English</strong> <span>— Business fluent</span></span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== Project detail modal ===== -->
+    <dialog class="modal" id="project-modal" aria-labelledby="project-modal-title">
+        <button type="button" class="modal-close" aria-label="Close">×</button>
+        <div class="modal-content"></div>
+    </dialog>
+
+    <!-- ===== Shared footer ===== -->
+    <footer class="site-footer">
         <div class="footer-main">
-            <div class="footer-brand">Kaz's Site</div>
-            <p class="footer-tagline">Engineer · Builder · Explorer</p>
+            <div class="footer-brand">Kazuki Suwabe</div>
+            <p class="footer-tagline">Engineer · Researcher · Builder</p>
             <div class="footer-links">
-                <a href="mailto:ksuwabe30@gmail.com" class="footer-icon-link" title="Email">
-                    <i class="material-icons">email</i>
+                <a href="mailto:ksuwabe30@gmail.com" aria-label="Email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
                 </a>
-                <a href="https://github.com/ksuwa55" class="footer-icon-link" title="GitHub" target="_blank">
-                    <i class="material-icons">code</i>
+                <a href="https://github.com/ksuwa55" target="_blank" rel="noopener" aria-label="GitHub">
+                    <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/kazuki-suwabe-6121761bb/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
                 </a>
             </div>
-            <a href="#" class="footer-top-link">
-                <i class="material-icons">keyboard_arrow_up</i>
-                <span>Back to top</span>
-            </a>
+            <p class="footer-switch"><a href="research.html">Switch to Research Portfolio →</a></p>
         </div>
-        <div class="footer-copyright">
-            © 2026 Kaz's site
-        </div>
+        <div class="footer-copyright">© <span data-year>2026</span> Kazuki Suwabe</div>
     </footer>
-    <!-- Compiled and minified JavaScript -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script src="asset/js/custom.js"></script>
-    <script>
-        AOS.init();
-    </script>
+
+    <script src="asset/js/main.js"></script>
 </body>
 </html>
